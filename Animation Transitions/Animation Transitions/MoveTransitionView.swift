@@ -8,8 +8,21 @@
 import SwiftUI
 
 struct MoveTransitionView: View {
+    @State private var show = false
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        ZStack {
+            BackgroundView()
+            VStack {
+                if show {
+                    RoundedRectangle(cornerRadius: 25)
+                        .fill(.pink.gradient)
+                        .frame(width: 200, height: 200)
+                }
+                Button(show ? "Hide" : "Show") {
+                    show.toggle()
+                }
+            }
+        }
     }
 }
 

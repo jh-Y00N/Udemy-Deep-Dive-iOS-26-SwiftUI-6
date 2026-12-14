@@ -9,13 +9,27 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        NavigationStack {
+            Form {
+                Section("Built-in Transitions") {
+                    NavigationLink("Move Transition") {
+                        
+                    }
+                    NavigationLink("Slide Transition") {
+                        
+                    }
+                    NavigationLink("Asymmetric Transition") {
+                        
+                    }
+                    NavigationLink("Combined Transition") {
+                        
+                    }
+                }
+                Section("Custom Transitions") {
+                    
+                }
+            }
         }
-        .padding()
     }
 }
 
